@@ -1,0 +1,633 @@
+OrderID,CustomerName,Email,Product,Category,Region,Quantity,UnitPrice,OrderDate
+1564,john garcia,john.garcia@example.com,nike,FOOTWEAR,east,8,N/A,22/01/2024
+1488, Sara Lopez ,sara.lopez@example.com, Nike ,FOOTWEAR,North,10,97.01,02-23-2024
+1097, Ahmed Chen ,ahmed.chen@example.com, Adidas,ACCESSORIES,north,9,172.31,12-12-2024
+1453,SARA KHAN,sara.khan@example.com,puma,Footwear,west,7,194.27,07-Oct-2024
+1430,n/a,priya.patel@example.com,puma,accessories,S.,7,69.17,22/08/2024
+1304,-,sara.brown@example.com,Reebok,Foot Wear,S.,2,$43.76,2024-03-17
+1144,SARA GARCIA,sara.garcia@example.com,ADIDAS,Apparel,S.,10,199.16,2024-05-31
+1232,WEI BROWN,wei.brown@example.com,New Balance,APPAREL,east,10,246.41,13-Feb-2025
+1329,MARIA GARCIA,maria.garcia@example.com,New Balance,Foot Wear,west,5,226.48,03-20-2025
+1569,PRIYA PATEL,priya.patel@example.com,New Balance,Appar.,south,7,246.95,02-11-2025
+1529, Priya Lopez ,priya.lopez@example.com,adidas ,Foot Wear,west,5,101.52,05-19-2024
+1360,MARIA KHAN,maria.khan@example.com,new balance ,Footwear,West,5,112.24,2024-03-01
+1368,TOM KHAN,tom.khan@example.com, Nike ,Footwear,N.,8,$156.67,01-25-2024
+1116,Ahmed Lopez,ahmed.lopez@example.com,new balance ,Access.,east,8,$101.00,2025-03-05
+1080,priya brown,priya.brown@example.com, reebok,footwear,N.,n/a,223.73,20/01/2025
+1048, Priya Patel ,priya.patel@example.com,REEBOK,Accessories,west,9,99.48,03/06/2024
+1010,Maria Chen,maria.chen@example.com,Nike,Foot Wear,East,4,52.24,2024-10-03
+1454,Wei Patel,wei.patel@example.com,New Balance,Access.,W.,3,130.96,2025-03-14
+1175,maria garcia,maria.garcia@example.com,PUMA,Apparel,South,5,209.94,25-Feb-2025
+1081, Tom Khan ,tom.khan@example.com, Nike ,Apparel,east,7,108.93,07-Jan-2025
+1468,Sara Garcia,sara.garcia@example.com,Reebok,Apparel,E.,4,217.3,18-Oct-2024
+1355,ahmed khan,ahmed.khan@example.com,puma,Foot Wear,E.,2,177.03,
+1350,AHMED SMITH,ahmed.smith@example.com, Nike ,Access.,W.,9,77.79,19-Apr-2024
+1317,John Chen,john.chen@example.com,Puma,ACCESSORIES,South,6,233.32,2024-08-28
+1103, Wei Chen ,wei.chen@example.com,REEBOK,Access.,N.,2,94.43,2024-06-03
+1362,JOHN CHEN,john.chen@example.com, Adidas,Footwear,east,4,105.02,13-May-2025
+1334,AHMED SMITH,ahmed.smith@example.com,PUMA,Access.,NORTH,-3,105.79,23/04/2024
+1318, Tom Patel ,tom.patel@example.com,nike,apparel,North,7,88.03,2024-08-23
+1392,Maria Patel,maria.patel@example.com,puma,Foot Wear,E.,2,151.56,2024-11-12
+1429,WEI SMITH,wei.smith@example.com,ADIDAS,apparel,South,1,97.54,23-Jan-2024
+1111, Tom Smith ,tom.smith@example.com,New Balance,APPAREL,East,9,229.66,09-Dec-2024
+1243,SARA CHEN,sara.chen@example.com,REEBOK,FOOTWEAR,N.,4,161.04,03/04/2024
+1312,WEI CHEN,wei.chen@example.com, reebok,FOOTWEAR,east,1,246.92,2024-04-09
+1264,Sara Brown,sara.brown@example.com,PUMA,Appar.,South,6,89.54,25-Mar-2025
+1391, Ahmed Brown ,ahmed.brown@example.com,NEW BALANCE,Appar.,W.,10,166.39,15-Nov-2024
+1037,WEI KHAN,wei.khan@example.com,NIKE,Foot Wear,W.,,182.6,05/10/2024
+1498,Tom Smith,tom.smith@example.com, Nike ,Apparel,South,10,$219.83,28/04/2024
+1045,Priya Patel,priya.patel@example.com,nike,Foot Wear,north,7,37.21,12-Mar-2025
+1506,DIEGO SMITH,diego.smith@example.com, Adidas,Appar.,north,2,53.26,23/04/2025
+1058,sara chen,sara.chen@example.com,Reebok,FOOTWEAR,South,3,146.12,2024-12-25
+1031,diego smith,diego.smith@example.com,REEBOK,APPAREL,East,2,192.61,03-Apr-2024
+1384,ahmed patel,ahmed.patel@example.com,New Balance,Access.,west,9,92.15,15-Apr-2024
+1112,john lopez,john.lopez@example.com,REEBOK,FOOTWEAR,West,9,89.17,12/10/2024
+1244,ahmed patel,ahmed.patel@example.com,NEW BALANCE,Appar.,south,1,25.09,2024-04-29
+1131,Priya Chen,priya.chen@example.com,ADIDAS,accessories,E.,7,113.16,28/03/2025
+1101,Sara Smith,sara.smith@example.com,NIKE,Accessories,south,Unknown,201.23,2024-11-04
+1559,tom patel,tom.patel@example.com,Puma,footwear,south,9,$207.77,11-Jan-2024
+1391, Ahmed Brown ,ahmed.brown@example.com,NEW BALANCE,Appar.,W.,10,166.39,15-Nov-2024
+1562,diego lopez,diego.lopez@example.com,NEW BALANCE,Foot Wear,W.,,39.67,05-20-2024
+1330,priya khan,priya.khan@example.com,Reebok,Foot Wear,east,3,$193.71,02-27-2025
+1232,WEI BROWN,wei.brown@example.com,New Balance,APPAREL,east,10,246.41,13-Feb-2025
+1272,PRIYA PATEL,priya.patel@example.com, Adidas,FOOTWEAR,E.,3,46.26,2024-07-13
+1342, Priya Chen ,priya.chen@example.com,Reebok,Foot Wear,west,10,204.23,2024-08-20
+1349, Maria Lopez ,maria.lopez@example.com,NIKE,APPAREL,NORTH,10,$190.86,17-Oct-2024
+1450,wei brown,wei.brown@example.com, Nike ,accessories,NORTH,3,$152.69,06-12-2024
+1370, Priya Brown ,priya.brown@example.com,New Balance,Apparel,E.,4,129.58,10-Aug-2024
+1369,PRIYA KHAN,priya.khan@example.com,nike,Foot Wear,East,4,40.51,08-Sep-2024
+1053, Priya Chen ,priya.chen@example.com,nike,Access.,West,-,46.71,15-Jan-2025
+1496,MARIA SMITH,maria.smith@example.com,puma,apparel,East,2,$214.72,01-22-2025
+1170, Maria Smith ,maria.smith@example.com,Puma,Apparel,east,8,149.78,30/07/2024
+1354,WEI CHEN,wei.chen@example.com,New Balance,Access.,West,4,92.08,30/03/2024
+1455,priya garcia,priya.garcia@example.com, Adidas,apparel,North,6,32.07,01/03/2024
+1549,WEI SMITH,wei.smith@example.com,Nike,footwear,South,2,94.44,15-Jul-2024
+1535,Priya Patel,priya.patel@example.com,ADIDAS,Appar.,north,10,102.67,25-Mar-2025
+1490,wei chen,wei.chen@example.com, Adidas,APPAREL,west,8,202.51,02-Oct-2024
+1585, Sara Brown ,sara.brown@example.com,new balance ,ACCESSORIES,North,9,189.25,2025-01-15
+1130,Sara Smith,sara.smith@example.com,adidas ,APPAREL,West,9,120.78,2024-06-24
+1533,AHMED BROWN,ahmed.brown@example.com, Nike ,Apparel,West,8,150.47,02-21-2024
+1365,TOM BROWN,tom.brown@example.com,puma,Appar.,east,10,138.9,17-Apr-2025
+1270,Priya Lopez,priya.lopez@example.com,new balance ,Accessories,N.,n/a,139.3,13-Aug-2024
+1310,Wei Lopez,-,Adidas,accessories,East,2,58.65,09-Feb-2025
+1142,DIEGO KHAN,diego.khan@example.com,Reebok,FOOTWEAR,N.,3,40.55,20/02/2025
+1211,Tom Patel,tom.patel@example.com,New Balance,footwear,S.,5,203.92,02-04-2024
+1547, Ahmed Khan ,ahmed.khan@example.com,REEBOK,footwear,E.,9,140.76,15/03/2025
+1406,maria lopez,maria.lopez@example.com,Adidas,Apparel,E.,7,148.63,2024-11-02
+1594,Ahmed Chen,ahmed.chen@example.com,new balance ,Appar.,South,1,41.01,2025-04-03
+1132,diego lopez,diego.lopez@example.com,NIKE,FOOTWEAR,North,9,125.24,2024-10-27
+1194,ahmed smith,ahmed.smith@example.com,REEBOK,ACCESSORIES,S.,10,56.09,06-18-2024
+1046,MARIA CHEN,maria.chen@example.com, reebok,Footwear,S.,5,$119.81,2025-04-07
+1294,diego smith,diego.smith@example.com, reebok,Foot Wear,S.,9,-,10/02/2024
+1192,tom garcia,tom.garcia@example.com, reebok,Footwear,S.,1,43.85,2024-11-09
+1014, Ahmed Chen ,ahmed.chen@example.com,Nike,Apparel,north,9,222.6,2025-02-17
+1210,MARIA KHAN,maria.khan@example.com,NEW BALANCE,accessories,E.,NA,$48.34,04-07-2025
+1492,Priya Khan,priya.khan@example.com,NEW BALANCE,footwear,South,3,52.91,2024-12-05
+1061, John Lopez ,john.lopez@example.com,ADIDAS,ACCESSORIES,South,6,195.4,05-19-2024
+1230, Tom Khan ,tom.khan@example.com,PUMA,Apparel,East,5,$208.85,10-20-2024
+1496,MARIA SMITH,maria.smith@example.com,puma,apparel,East,2,$214.72,01-22-2025
+1209,Priya Chen,priya.chen@example.com,New Balance,Accessories,E.,2,159.51,30/09/2024
+1155,tom khan,tom.khan@example.com,NIKE,Footwear,South,3,47.77,2024-03-02
+1185, Wei Patel ,wei.patel@example.com,Reebok,footwear,East,6,$24.12,22-Feb-2024
+1552,Sara Smith,sara.smith@example.com, reebok,APPAREL,South,8,$36.30,
+1073,tom smith,tom.smith@example.com,New Balance,Access.,S.,7,179.35,03/01/2025
+1599, John Khan ,john.khan@example.com,Adidas,Apparel,N.,1,83.82,03-27-2024
+1373,Sara Brown,-,PUMA,ACCESSORIES,W.,5,206.3,2024-01-10
+1319,SARA PATEL,sara.patel@example.com, Adidas,FOOTWEAR,W.,1,Unknown,02-11-2024
+1067,tom chen,tom.chen@example.com,PUMA,accessories,South,3,55.16,03-27-2025
+1013,SARA CHEN,sara.chen@example.com,Adidas,Accessories,W.,10,79.98,02-Jun-2024
+1107,john smith,john.smith@example.com, reebok,Apparel,west,1,30.42,28/07/2024
+1416, Tom Khan ,tom.khan@example.com, Nike ,APPAREL,S.,1,118.0,01-Apr-2024
+1105,maria lopez,maria.lopez@example.com, reebok,Access.,W.,9,204.46,2024-07-04
+1470,sara smith,sara.smith@example.com, Adidas,Foot Wear,north,5,88.84,12/08/2024
+1386,Sara Lopez,sara.lopez@example.com,puma,Apparel,NORTH,5,30.98,30/04/2024
+1424,AHMED CHEN,ahmed.chen@example.com,REEBOK,Apparel,NORTH,8,202.24,12-Nov-2024
+1268,priya chen,priya.chen@example.com,New Balance,Footwear,East,8,127.82,08/04/2024
+1201, Ahmed Khan ,ahmed.khan@example.com, reebok,Access.,West,9,$32.20,02-01-2024
+1102, Ahmed Smith ,ahmed.smith@example.com, reebok,ACCESSORIES,S.,8,96.06,17/10/2024
+1376,sara smith,sara.smith@example.com,adidas ,ACCESSORIES,NORTH,1,119.31,19-Sep-2024
+1553,Priya Lopez,priya.lopez@example.com,PUMA,Access.,north,5,216.23,2025-04-01
+1339, Maria Brown ,maria.brown@example.com, Adidas,apparel,W.,2,107.31,26/02/2024
+1287,Ahmed Lopez,ahmed.lopez@example.com,PUMA,Apparel,N.,2,59.28,2024-12-31
+1136,MARIA BROWN,maria.brown@example.com, reebok,Foot Wear,north,,100.17,01-12-2025
+1091, Ahmed Brown ,ahmed.brown@example.com, Adidas,FOOTWEAR,West,3,108.35,01-04-2025
+1556, Tom Smith ,tom.smith@example.com,new balance ,Apparel,West,7,118.84,24-Jun-2024
+1106,Tom Brown,tom.brown@example.com,new balance ,footwear,south,9,184.89,19-Sep-2024
+1137, Sara Khan ,sara.khan@example.com,Reebok,accessories,South,1,157.28,2024-09-20
+1027,diego brown,diego.brown@example.com,Adidas,Apparel,N.,3,79.84,02-May-2025
+1501,Diego Khan,diego.khan@example.com,Adidas,ACCESSORIES,NORTH,5,$230.94,16-Sep-2024
+1124,Tom Brown,tom.brown@example.com,ADIDAS,ACCESSORIES,South,5,34.55,28/04/2025
+1127,tom lopez,tom.lopez@example.com,nike,ACCESSORIES,S.,5,184.5,17-Apr-2025
+1188,SARA LOPEZ,sara.lopez@example.com,REEBOK,FOOTWEAR,W.,3,22.14,2025-04-05
+1322,john khan,john.khan@example.com,Nike,apparel,East,2,54.03,04/10/2024
+1123,Unknown,diego.brown@example.com,NIKE,footwear,west,9,26.04,2024-07-17
+1269,tom garcia,tom.garcia@example.com, Nike ,apparel,South,2,121.04,22-Jan-2024
+1177,DIEGO KHAN,diego.khan@example.com,PUMA,Appar.,North,4,60.84,2024-05-12
+1303,sara garcia,sara.garcia@example.com,PUMA,Access.,East,2,109.38,20/04/2025
+1224, Sara Lopez ,sara.lopez@example.com,NEW BALANCE,Access.,West,7,61.11,22/07/2024
+1425,wei chen,wei.chen@example.com,Adidas,Apparel,South,5,$173.33,2024-10-10
+1043,TOM BROWN,tom.brown@example.com,new balance ,accessories,NORTH,7,$81.45,09-04-2024
+1180, Priya Patel ,priya.patel@example.com, Nike ,APPAREL,east,5,$75.27,2025-01-04
+1283,WEI KHAN,wei.khan@example.com,New Balance,Appar.,North,9,25.17,05-21-2024
+1121, Priya Brown ,priya.brown@example.com, reebok,Footwear,East,2,98.34,19-May-2024
+1336,john brown,john.brown@example.com,NIKE,footwear,south,3,117.71,22/01/2024
+1028,MARIA LOPEZ,maria.lopez@example.com,Nike,apparel,North,1,24.69,05-11-2024
+1129, Tom Smith ,tom.smith@example.com,new balance ,accessories,west,7,178.8,2025-05-07
+1145,priya brown,priya.brown@example.com, Adidas,Apparel,south,10,22.78,15/12/2024
+1515,Wei Chen,wei.chen@example.com,Nike,Apparel,north,5,37.8,12-Jan-2024
+1400,john smith,john.smith@example.com,Nike,ACCESSORIES,NORTH,7,60.75,
+1040, Tom Smith ,tom.smith@example.com,REEBOK,Apparel,south,7,237.39,29-Feb-2024
+1338,WEI KHAN,wei.khan@example.com,puma,APPAREL,S.,10,n/a,2024-10-02
+1371, Ahmed Patel ,ahmed.patel@example.com, reebok,footwear,W.,9,38.21,24-Sep-2024
+1016,AHMED CHEN,ahmed.chen@example.com,adidas ,Foot Wear,W.,1,unknown,2024-07-05
+1008,,wei.lopez@example.com,ADIDAS,Access.,W.,6,47.83,2024-04-27
+1584,priya patel,priya.patel@example.com,New Balance,ACCESSORIES,West,n/a,27.77,01-14-2025
+1288,priya brown,priya.brown@example.com,puma,Appar.,West,10,$130.95,24/06/2024
+1389,Priya Smith,priya.smith@example.com,new balance ,footwear,west,1,104.95,2024-05-28
+1526, Sara Brown ,sara.brown@example.com, reebok,Apparel,S.,8,94.04,29/06/2024
+1457,Priya Brown,priya.brown@example.com,New Balance,Appar.,west,10,184.17,22-Feb-2025
+1326,Tom Khan,tom.khan@example.com,Adidas,Access.,east,5,248.64,2025-04-05
+1328,priya khan,priya.khan@example.com,NEW BALANCE,Foot Wear,E.,10,173.36,05-25-2024
+1159,Wei Patel,wei.patel@example.com,new balance ,accessories,east,7,40.18,02-04-2025
+1366,tom chen,tom.chen@example.com,ADIDAS,Foot Wear,East,8,$233.26,03/01/2025
+1493, Ahmed Patel ,ahmed.patel@example.com,Adidas,FOOTWEAR,South,4,$207.15,01-04-2025
+1079, Ahmed Smith ,ahmed.smith@example.com,REEBOK,Apparel,East,6,43.84,20/02/2025
+1442,JOHN PATEL,john.patel@example.com,ADIDAS,apparel,South,8,123.65,04-08-2024
+1523, Maria Lopez ,maria.lopez@example.com,New Balance,Apparel,N.,2,89.23,25-Jan-2024
+1049,john lopez,john.lopez@example.com,NIKE,APPAREL,E.,-5,$111.04,04-07-2025
+1390,unknown,wei.garcia@example.com,PUMA,APPAREL,West,3,31.19,2024-02-04
+1134,wei brown,wei.brown@example.com,ADIDAS,APPAREL,South,6,219.07,15-Sep-2024
+1157,Sara Brown,sara.brown@example.com,Adidas,Footwear,South,4,164.97,03/02/2024
+1487,MARIA CHEN,maria.chen@example.com,Adidas,Footwear,south,7,71.95,2024-04-24
+1057,Sara Chen,sara.chen@example.com,nike,APPAREL,N.,9,187.27,02-Sep-2024
+1169, Tom Chen ,tom.chen@example.com,NEW BALANCE,Footwear,north,3,$128.92,05-Oct-2024
+1247, Ahmed Brown ,ahmed.brown@example.com, Nike ,APPAREL,south,1,45.97,
+1204, Sara Chen ,sara.chen@example.com,Puma,Appar.,South,3,197.94,12-28-2024
+1434,wei lopez,wei.lopez@example.com,Puma,FOOTWEAR,East,4,172.95,03-Apr-2024
+1055,WEI LOPEZ,wei.lopez@example.com,Reebok,accessories,North,6,$149.85,04-29-2024
+1237,AHMED BROWN,ahmed.brown@example.com,New Balance,APPAREL,E.,9,224.62,04-20-2025
+1296,TOM LOPEZ,tom.lopez@example.com, reebok,Access.,west,,187.2,12-02-2024
+1229,John Chen,john.chen@example.com,NEW BALANCE,Access.,west,10,98.12,14/07/2024
+1239,john smith,john.smith@example.com,NIKE,accessories,E.,2,41.98,2024-02-12
+1505,SARA GARCIA,sara.garcia@example.com,puma,Appar.,S.,5,225.84,02-Aug-2024
+1214, John Lopez ,john.lopez@example.com,ADIDAS,Apparel,North,9,153.15,03-Oct-2024
+1315,Diego Garcia,diego.garcia@example.com,nike,footwear,West,7,64.66,01-31-2024
+1126,Ahmed Patel,ahmed.patel@example.com,REEBOK,Appar.,south,7,103.95,24/08/2024
+1025,wei brown,wei.brown@example.com,New Balance,footwear,south,3,113.75,2025-01-29
+1358,JOHN CHEN,john.chen@example.com,New Balance,Appar.,east,1,62.26,2024-06-09
+1174,DIEGO PATEL,, reebok,ACCESSORIES,north,5,176.59,08-31-2024
+1251,Ahmed Garcia,ahmed.garcia@example.com,NEW BALANCE,Foot Wear,S.,5,45.41,05/09/2024
+1059,SARA KHAN,sara.khan@example.com,new balance ,Foot Wear,West,7,$115.68,2024-08-30
+1530,Maria Garcia,maria.garcia@example.com,Reebok,apparel,West,10,n/a,01-19-2024
+1153,Sara Smith,sara.smith@example.com, Nike ,Foot Wear,East,4,$133.17,04-Apr-2025
+1472, John Patel ,john.patel@example.com,PUMA,ACCESSORIES,South,2,$99.15,2024-11-01
+1558,Sara Khan,sara.khan@example.com,New Balance,APPAREL,south,5,87.32,06-Apr-2025
+1161,Diego Lopez,diego.lopez@example.com,puma,Accessories,S.,7,214.4,29/06/2024
+1382,wei garcia,wei.garcia@example.com, Adidas,Apparel,south,6,81.18,11-Mar-2024
+1437,ahmed patel,ahmed.patel@example.com, Nike ,accessories,south,7,106.28,unknown
+1215,AHMED BROWN,ahmed.brown@example.com,Reebok,Access.,south,9,135.5,01/04/2024
+1346,Diego Chen,diego.chen@example.com,new balance ,APPAREL,East,1,104.27,01-Jul-2024
+1409,tom patel,tom.patel@example.com,NIKE,Accessories,west,4,$66.29,06-18-2024
+1114, Tom Lopez ,tom.lopez@example.com,ADIDAS,Accessories,West,10,75.05,03-Jul-2024
+1291, Diego Smith ,diego.smith@example.com,Nike,ACCESSORIES,south,1,32.22,30-Apr-2024
+1575,TOM LOPEZ,tom.lopez@example.com,New Balance,Footwear,South,n/a,84.82,2024-05-31
+1293,PRIYA LOPEZ,priya.lopez@example.com,NIKE,ACCESSORIES,West,2,217.84,05-Aug-2024
+1557,WEI KHAN,wei.khan@example.com,Nike,Foot Wear,North,4,unknown,2024-09-02
+1324,AHMED BROWN,ahmed.brown@example.com,REEBOK,Apparel,south,5,232.55,2024-02-29
+1531, Wei Khan ,wei.khan@example.com,Puma,ACCESSORIES,west,2,179.09,2024-05-27
+1513,maria lopez,maria.lopez@example.com,puma,FOOTWEAR,South,NA,26.4,10/01/2025
+1528,maria garcia,maria.garcia@example.com,ADIDAS,Appar.,W.,9,35.79,2025-01-16
+1054, Diego Lopez ,diego.lopez@example.com, reebok,Foot Wear,west,1,122.28,21/05/2024
+1460, Wei Lopez ,wei.lopez@example.com,puma,accessories,North,4,216.9,08-Jan-2025
+1459,sara patel,sara.patel@example.com,Nike,FOOTWEAR,E.,3,20.02,09-08-2024
+1147,priya smith,priya.smith@example.com,New Balance,FOOTWEAR,W.,2,239.29,01-29-2024
+1443,,tom.patel@example.com, reebok,Accessories,South,5,$34.78,2025-01-19
+1206,Tom Chen,tom.chen@example.com,ADIDAS,FOOTWEAR,West,7,25.68,29/11/2024
+1024,TOM PATEL,tom.patel@example.com,new balance ,ACCESSORIES,West,8,213.17,02-09-2024
+1378,AHMED LOPEZ,ahmed.lopez@example.com,adidas ,ACCESSORIES,south,7,174.81,2025-01-18
+1522, John Chen ,john.chen@example.com,Reebok,Appar.,North,8,108.06,10-May-2025
+1485,Ahmed Patel,ahmed.patel@example.com,Nike,Appar.,North,1,30.06,2024-01-05
+1018, Priya Khan ,priya.khan@example.com,nike,Foot Wear,South,8,220.4,05-10-2025
+1381,Tom Patel,tom.patel@example.com,Nike,Accessories,north,2,56.12,07-05-2024
+1572, Ahmed Smith ,ahmed.smith@example.com, reebok,APPAREL,W.,3,155.6,20-Aug-2024
+1087,AHMED BROWN,ahmed.brown@example.com,New Balance,FOOTWEAR,N.,8,221.93,2025-04-11
+1411,WEI KHAN,,Nike,FOOTWEAR,West,10,244.32,10/10/2024
+1535,Priya Patel,priya.patel@example.com,ADIDAS,Appar.,north,10,102.67,25-Mar-2025
+1542,Sara Brown,sara.brown@example.com,NEW BALANCE,Foot Wear,south,1,139.14,02-19-2024
+1340,tom garcia,tom.garcia@example.com,puma,Accessories,NORTH,8,158.09,13-Mar-2025
+1402,Sara Garcia,sara.garcia@example.com,new balance ,accessories,north,2,216.76,12-20-2024
+1168,john chen,john.chen@example.com,Nike,apparel,south,9,81.01,2024-07-03
+1218,MARIA PATEL,maria.patel@example.com,New Balance,accessories,West,4,68.65,2024-06-18
+1051,MARIA GARCIA,maria.garcia@example.com,adidas ,Access.,south,8,220.19,05-Jan-2025
+1233, Diego Khan ,diego.khan@example.com,NEW BALANCE,apparel,West,9,22.72,14/05/2024
+1415,PRIYA LOPEZ,priya.lopez@example.com,REEBOK,Appar.,north,4,73.91,07-10-2024
+1329,MARIA GARCIA,maria.garcia@example.com,New Balance,Foot Wear,west,5,226.48,03-20-2025
+1186,TOM KHAN,tom.khan@example.com,Nike,APPAREL,W.,9,224.23,n/a
+1306, Priya Smith ,priya.smith@example.com,Nike,APPAREL,N.,5,29.05,29-Mar-2025
+1193, Wei Patel ,wei.patel@example.com, Adidas,Apparel,west,1,22.84,2024-12-18
+1546,john patel,john.patel@example.com,PUMA,Apparel,west,7,47.63,04-09-2025
+1030,TOM PATEL,tom.patel@example.com, Nike ,ACCESSORIES,East,Unknown,$209.14,01-10-2025
+1066,WEI KHAN,wei.khan@example.com, reebok,Apparel,West,4,38.09,2024-11-20
+1197,MARIA KHAN,maria.khan@example.com,PUMA,Access.,E.,2,52.3,21-Apr-2025
+1387,priya brown,priya.brown@example.com,new balance ,Foot Wear,South,6,199.07,01-Feb-2024
+1071,sara lopez,sara.lopez@example.com,New Balance,Apparel,south,5,110.15,17/06/2024
+1448,ahmed khan,ahmed.khan@example.com,nike,accessories,South,3,40.57,04-22-2024
+1235,diego brown,diego.brown@example.com,Reebok,footwear,West,3,225.45,2024-10-14
+1317,John Chen,john.chen@example.com,Puma,ACCESSORIES,South,6,233.32,2024-08-28
+1577,John Patel,john.patel@example.com,new balance ,FOOTWEAR,N.,2,93.03,27-Oct-2024
+1404,maria smith,maria.smith@example.com,Puma,Accessories,S.,7,65.28,01-13-2024
+1524,Wei Garcia,wei.garcia@example.com, reebok,FOOTWEAR,North,N/A,248.51,04-06-2025
+1015,Tom Khan,tom.khan@example.com,NIKE,Apparel,north,5,98.86,08-04-2024
+1439,JOHN PATEL,john.patel@example.com,puma,ACCESSORIES,E.,1,unknown,21/08/2024
+1271,MARIA GARCIA,maria.garcia@example.com,PUMA,Foot Wear,E.,1,126.62,-
+1284,SARA LOPEZ,sara.lopez@example.com,Puma,FOOTWEAR,North,10,144.78,06-08-2024
+1276,Wei Lopez,wei.lopez@example.com,nike,Accessories,east,3,95.72,2025-01-08
+1447,john garcia,john.garcia@example.com, reebok,Accessories,west,10,139.61,03-Jun-2024
+1358,JOHN CHEN,john.chen@example.com,New Balance,Appar.,east,1,62.26,2024-06-09
+1331,SARA CHEN,sara.chen@example.com,new balance ,apparel,North,3,211.88,
+1254, Tom Khan ,tom.khan@example.com, Nike ,ACCESSORIES,West,3,136.08,06-15-2024
+1135,Tom Lopez,tom.lopez@example.com,REEBOK,Footwear,north,5,86.39,05-17-2024
+1475,DIEGO SMITH,diego.smith@example.com,adidas ,Appar.,N.,1,84.53,01-27-2024
+1333,MARIA LOPEZ,maria.lopez@example.com,PUMA,Access.,NORTH,5,138.19,03-22-2025
+1361,AHMED CHEN,ahmed.chen@example.com, reebok,Apparel,S.,4,199.89,02-25-2025
+1404,maria smith,maria.smith@example.com,Puma,Accessories,S.,7,65.28,01-13-2024
+1590, Diego Lopez ,diego.lopez@example.com,NEW BALANCE,Foot Wear,West,5,185.59,25/03/2024
+1227,sara brown,sara.brown@example.com,NEW BALANCE,Footwear,S.,3,170.65,21-Jul-2024
+1516, John Smith ,john.smith@example.com,NIKE,ACCESSORIES,west,8,22.33,2024-09-04
+1108,ahmed lopez,ahmed.lopez@example.com,REEBOK,Appar.,west,2,144.04,07/01/2025
+1591, Tom Smith ,tom.smith@example.com,new balance ,APPAREL,west,4,185.63,17-Mar-2024
+1104, Maria Patel ,maria.patel@example.com,Adidas,Accessories,west,3,225.88,23/04/2024
+1266,AHMED PATEL,ahmed.patel@example.com,New Balance,footwear,South,5,229.2,2024-10-12
+1509,Maria Smith,maria.smith@example.com,REEBOK,footwear,west,5,120.62,09-Jan-2024
+1241, Diego Chen ,diego.chen@example.com,New Balance,ACCESSORIES,W.,9,144.12,2024-01-06
+1582,John Patel,john.patel@example.com,PUMA,apparel,S.,4,242.7,02-16-2024
+1203,Maria Chen,maria.chen@example.com,Reebok,Access.,S.,4,177.01,10-11-2024
+1565,diego brown,diego.brown@example.com,PUMA,FOOTWEAR,north,6,$46.03,08-06-2024
+1083, Wei Brown ,wei.brown@example.com,Nike,ACCESSORIES,E.,3,N/A,2025-05-01
+1118, Priya Smith ,priya.smith@example.com,Puma,ACCESSORIES,South,2,162.55,23/08/2024
+1539,sara garcia,sara.garcia@example.com,Puma,Foot Wear,East,7,42.57,14/06/2024
+1166,wei garcia,wei.garcia@example.com,Nike,Appar.,West,7,$145.59,2025-03-09
+1321, Maria Chen ,maria.chen@example.com,ADIDAS,APPAREL,E.,7,99.4,2024-07-07
+1189,ahmed smith,N/A,Puma,Foot Wear,S.,4,243.82,18-Dec-2024
+1574,Sara Khan,sara.khan@example.com, Adidas,Access.,East,6,82.99,12-07-2024
+1525,ahmed garcia,ahmed.garcia@example.com,Nike,Apparel,North,5,160.93,12/06/2024
+1092,john khan,N/A,NEW BALANCE,APPAREL,West,2,242.34,07-Mar-2025
+1261,sara chen,sara.chen@example.com,Puma,Accessories,North,4,N/A,17/04/2024
+1138,sara patel,sara.patel@example.com,Reebok,apparel,South,3,195.14,2024-02-08
+1056,,wei.lopez@example.com,New Balance,apparel,S.,5,$219.28,27/01/2024
+1473,priya garcia,priya.garcia@example.com,Reebok,apparel,S.,9,46.45,2025-02-18
+1088, Ahmed Patel ,ahmed.patel@example.com,Puma,FOOTWEAR,south,9,77.64,17/02/2024
+1418,ahmed brown,ahmed.brown@example.com,NEW BALANCE,FOOTWEAR,east,7,$194.30,05/01/2025
+1357,diego patel,diego.patel@example.com, Adidas,Access.,West,5,236.31,2025-02-23
+1280,Sara Brown,sara.brown@example.com, Nike ,Access.,north,10,224.25,11/07/2024
+1139,PRIYA BROWN,priya.brown@example.com,PUMA,APPAREL,North,8,215.52,06-14-2024
+1345,TOM CHEN,tom.chen@example.com,puma,Foot Wear,West,5,45.16,07-19-2024
+1410,diego brown,diego.brown@example.com,Adidas,Apparel,West,1,127.3,2024-04-04
+1023,MARIA CHEN,maria.chen@example.com,Reebok,Footwear,N.,4,$139.13,12-07-2024
+1164, John Garcia ,john.garcia@example.com, Adidas,APPAREL,South,1,110.07,10/05/2025
+1595,Diego Lopez,diego.lopez@example.com, reebok,APPAREL,E.,2,198.0,07/03/2025
+1576,Wei Patel,wei.patel@example.com,nike,Appar.,East,3,46.79,09-16-2024
+1128,diego brown,diego.brown@example.com,puma,Accessories,north,6,149.54,02-20-2024
+1359,PRIYA KHAN,priya.khan@example.com, Adidas,Appar.,W.,3,210.16,
+1240,diego brown,diego.brown@example.com,REEBOK,footwear,east,3,26.57,03-21-2025
+1352,JOHN GARCIA,john.garcia@example.com,adidas ,accessories,West,,126.76,01-15-2024
+1427,SARA BROWN,sara.brown@example.com,adidas ,ACCESSORIES,west,2,184.12,2024-01-10
+1262,sara smith,sara.smith@example.com,puma,apparel,N.,10,$78.75,2024-01-05
+1098,Sara Khan,sara.khan@example.com,adidas ,Access.,south,5,132.47,05-Oct-2024
+1491, Maria Smith ,maria.smith@example.com,Reebok,ACCESSORIES,S.,,103.35,10/03/2025
+1463, Sara Lopez ,sara.lopez@example.com, Adidas,Footwear,S.,5,41.97,2025-04-04
+1554,Diego Brown,diego.brown@example.com,puma,Footwear,east,5,33.66,2024-02-07
+1456,TOM PATEL,tom.patel@example.com,New Balance,ACCESSORIES,N.,7,$104.48,20-Oct-2024
+1202, Priya Chen ,priya.chen@example.com,PUMA,footwear,West,9,86.16,2024-01-28
+1003, Wei Patel ,unknown,adidas ,apparel,E.,2,187.7,2025-02-01
+1385, Maria Lopez ,maria.lopez@example.com,Reebok,Apparel,NORTH,7,48.98,
+1536,Diego Brown,diego.brown@example.com,adidas ,Access.,east,10,$91.14,08-20-2024
+1541, Ahmed Lopez ,ahmed.lopez@example.com,PUMA,Appar.,west,7,26.08,10-24-2024
+1146,priya chen,priya.chen@example.com,Nike,Accessories,NORTH,4,201.54,01/10/2024
+1323, Tom Chen ,tom.chen@example.com, Nike ,Footwear,north,9,98.84,04-04-2025
+1019,Diego Chen,diego.chen@example.com,NEW BALANCE,Footwear,East,10,44.93,22/10/2024
+1445,John Lopez,john.lopez@example.com,REEBOK,Accessories,east,-2,112.42,23/05/2024
+1260,ahmed khan,ahmed.khan@example.com,REEBOK,Accessories,N.,7,99.24,2024-08-13
+1298,priya garcia,priya.garcia@example.com,Reebok,Accessories,East,3,212.65,26/03/2024
+1482, Sara Garcia ,sara.garcia@example.com,NEW BALANCE,accessories,W.,5,207.66,2024-10-02
+1393,Diego Chen,diego.chen@example.com, reebok,Footwear,South,5,182.29,2025-04-23
+1190, John Brown ,john.brown@example.com,nike,Footwear,North,5,NA,12-12-2024
+1399,Tom Smith,tom.smith@example.com,REEBOK,FOOTWEAR,East,8,$230.22,30-Jul-2024
+1593, Sara Garcia ,sara.garcia@example.com,new balance ,APPAREL,west,9,37.82,05-Mar-2024
+1196, Tom Patel ,tom.patel@example.com,new balance ,apparel,west,6,214.19,2024-02-28
+1140,PRIYA GARCIA,priya.garcia@example.com,NEW BALANCE,Apparel,North,-8,56.34,03/06/2024
+1082, John Patel ,john.patel@example.com,adidas ,Apparel,NORTH,5,118.01,08-10-2024
+1200, Ahmed Lopez ,ahmed.lopez@example.com,puma,accessories,South,10,$231.87,01-24-2025
+1537,John Chen,john.chen@example.com, reebok,Foot Wear,S.,5,89.84,2025-02-26
+1397, John Chen ,john.chen@example.com,New Balance,Foot Wear,West,1,162.77,05-Mar-2025
+1084,tom lopez,tom.lopez@example.com,PUMA,Apparel,S.,6,$77.41,03-01-2024
+1347,priya lopez,priya.lopez@example.com,ADIDAS,Access.,North,5,$143.84,22-Dec-2024
+1592,Wei Khan,wei.khan@example.com,puma,footwear,N.,6,$156.72,05-20-2024
+1179, Maria Smith ,maria.smith@example.com,puma,Access.,west,6,89.49,10-31-2024
+1099, Sara Lopez ,sara.lopez@example.com,Puma,Apparel,E.,2,78.98,11/11/2024
+1356, John Chen ,john.chen@example.com,NIKE,Appar.,E.,6,143.03,24/04/2025
+1074,priya lopez,priya.lopez@example.com,Reebok,accessories,east,4,246.42,22/02/2025
+1007,ahmed garcia,ahmed.garcia@example.com, Nike ,apparel,north,10,$131.78,03-25-2024
+1419,JOHN KHAN,unknown,NEW BALANCE,ACCESSORIES,East,6,236.64,03-06-2024
+1273,,maria.garcia@example.com,new balance ,footwear,South,1,196.78,07-Jan-2024
+1279,tom garcia,tom.garcia@example.com,PUMA,Apparel,South,6,NA,10-01-2024
+1154,diego brown,diego.brown@example.com,Nike,accessories,West,10,241.77,01-11-2025
+1437,ahmed patel,ahmed.patel@example.com, Nike ,accessories,south,7,106.28,unknown
+1191,maria chen,maria.chen@example.com,Nike,footwear,east,8,188.61,19-May-2024
+1568,Diego Patel,diego.patel@example.com,NEW BALANCE,APPAREL,S.,5,203.77,15-Aug-2024
+1466,ahmed chen,ahmed.chen@example.com,NIKE,Accessories,NORTH,9,22.46,2024-12-12
+1455,priya garcia,priya.garcia@example.com, Adidas,apparel,North,6,32.07,01/03/2024
+1050,DIEGO PATEL,diego.patel@example.com,Puma,accessories,E.,3,168.66,05-31-2024
+1038,sara lopez,sara.lopez@example.com,Adidas,footwear,E.,10,127.8,2024-11-02
+1208,Priya Khan,priya.khan@example.com,Nike,footwear,E.,2,79.49,2024-03-01
+1005,Sara Lopez,sara.lopez@example.com,NEW BALANCE,Footwear,north,3,34.61,02-28-2024
+1075,TOM LOPEZ,tom.lopez@example.com,Puma,ACCESSORIES,E.,2,$48.68,16/02/2024
+1248, John Smith ,john.smith@example.com, reebok,accessories,East,4,162.29,2024-12-25
+1047,PRIYA LOPEZ,priya.lopez@example.com,PUMA,Appar.,South,9,61.41,25/10/2024
+1302,MARIA PATEL,maria.patel@example.com,NIKE,Accessories,North,10,226.98,2024-08-27
+1070, Diego Smith ,diego.smith@example.com, reebok,accessories,east,5,$176.15,13-Dec-2024
+1502,Tom Patel,tom.patel@example.com,Nike,accessories,north,2,$111.83,27-Aug-2024
+1066,WEI KHAN,wei.khan@example.com, reebok,Apparel,West,4,38.09,2024-11-20
+1225,Ahmed Chen,ahmed.chen@example.com, Adidas,accessories,north,9,146.63,25/02/2025
+1286, Wei Garcia ,wei.garcia@example.com,New Balance,apparel,N.,2,183.35,19/07/2024
+1011,tom khan,tom.khan@example.com,ADIDAS,Appar.,West,7,20.5,09-Jan-2025
+1465, Sara Chen ,sara.chen@example.com,PUMA,Access.,east,9,207.23,2024-11-20
+1150, Priya Garcia ,priya.garcia@example.com,Adidas,APPAREL,West,3,147.16,04-13-2025
+1469,Unknown,ahmed.chen@example.com,New Balance,Appar.,NORTH,1,$101.40,08/09/2024
+1115,PRIYA KHAN,priya.khan@example.com,REEBOK,FOOTWEAR,east,1,53.56,27-Apr-2024
+1281,Sara Garcia,sara.garcia@example.com,New Balance,APPAREL,NORTH,7,105.46,20/01/2024
+1253,WEI GARCIA,wei.garcia@example.com, Nike ,Accessories,NORTH,2,42.34,30/04/2025
+1195,john smith,john.smith@example.com,REEBOK,Footwear,west,10,$122.83,2024-10-12
+1587,MARIA SMITH,maria.smith@example.com,nike,Footwear,West,8,167.85,27-Apr-2025
+1065,Priya Khan,priya.khan@example.com,Puma,Apparel,West,8,152.42,05-09-2025
+1415,PRIYA LOPEZ,priya.lopez@example.com,REEBOK,Appar.,north,4,73.91,07-10-2024
+1477,Tom Smith,tom.smith@example.com,NEW BALANCE,Footwear,S.,10,229.8,11-12-2024
+1219,AHMED SMITH,ahmed.smith@example.com,ADIDAS,ACCESSORIES,north,1,50.99,02-Apr-2024
+1407,MARIA LOPEZ,maria.lopez@example.com, reebok,Accessories,E.,1,$64.27,03-05-2024
+1069,Diego Patel,diego.patel@example.com, reebok,Accessories,W.,4,$54.70,2024-03-29
+1093, Tom Brown ,tom.brown@example.com,Reebok,APPAREL,west,1,64.77,2024-11-15
+1068, John Smith ,john.smith@example.com, Adidas,Foot Wear,W.,5,$100.95,2024-02-09
+1021,diego chen,diego.chen@example.com, reebok,accessories,east,9,68.34,19-Apr-2024
+1077, Sara Garcia ,sara.garcia@example.com,REEBOK,Accessories,North,5,236.25,02-May-2024
+1464, Sara Smith ,sara.smith@example.com,Reebok,Appar.,W.,3,184.04,07-May-2024
+1451,Sara Garcia,sara.garcia@example.com,ADIDAS,Foot Wear,N.,6,212.56,2024-06-07
+1236, Priya Smith ,priya.smith@example.com,NIKE,Appar.,N.,6,148.22,08/05/2025
+1438,PRIYA LOPEZ,priya.lopez@example.com,REEBOK,Access.,west,5,$114.02,08-11-2024
+1314,wei patel,wei.patel@example.com,Nike,Foot Wear,east,4,$72.91,11/07/2024
+1125,DIEGO CHEN,diego.chen@example.com,New Balance,Apparel,south,1,162.64,04/11/2024
+1228,Priya Lopez,priya.lopez@example.com,Nike,Access.,east,5,NA,09-14-2024
+1432,John Garcia,john.garcia@example.com,adidas ,FOOTWEAR,West,-6,123.25,2025-04-04
+1042,sara chen,sara.chen@example.com,puma,Foot Wear,north,2,211.39,04-May-2024
+1004,sara patel,sara.patel@example.com,REEBOK,footwear,East,8,125.54,07-23-2024
+1377,PRIYA SMITH,priya.smith@example.com,nike,Access.,NORTH,7,163.22,08-Apr-2024
+1479,Tom Patel,tom.patel@example.com,New Balance,FOOTWEAR,south,1,243.67,19-Jan-2025
+1064,tom patel,tom.patel@example.com, Adidas,Accessories,north,5,195.76,13/07/2024
+1509,Maria Smith,maria.smith@example.com,REEBOK,footwear,west,5,120.62,09-Jan-2024
+1109,john brown,john.brown@example.com,PUMA,ACCESSORIES,West,4,63.35,2025-04-24
+1255,JOHN LOPEZ,john.lopez@example.com,puma,footwear,W.,5,,2024-06-03
+1478,diego khan,diego.khan@example.com,ADIDAS,footwear,south,9,194.65,01-Mar-2024
+1374,Ahmed Garcia,ahmed.garcia@example.com, reebok,Appar.,E.,10,178.77,2025-02-21
+1205,sara garcia,sara.garcia@example.com,New Balance,accessories,W.,9,223.18,2025-02-25
+1000,JOHN SMITH,john.smith@example.com,Nike,Access.,South,3,$225.20,2024-11-04
+1147,priya smith,priya.smith@example.com,New Balance,FOOTWEAR,W.,2,239.29,01-29-2024
+1006, Wei Garcia ,wei.garcia@example.com,PUMA,Foot Wear,NORTH,9,44.47,2024-10-03
+1571,Maria Patel,maria.patel@example.com, Adidas,APPAREL,south,9,97.47,04-16-2025
+1290, Sara Lopez ,sara.lopez@example.com,new balance ,footwear,south,9,122.85,24-Apr-2025
+1201, Ahmed Khan ,ahmed.khan@example.com, reebok,Access.,West,9,$32.20,02-01-2024
+1436,PRIYA BROWN,priya.brown@example.com,adidas ,Appar.,south,8,111.6,Unknown
+1401,wei brown,wei.brown@example.com,Puma,FOOTWEAR,South,-,228.04,22-May-2024
+1467,Wei Garcia,wei.garcia@example.com,nike,Access.,S.,-,241.87,03-09-2024
+1428,John Brown,Unknown,Reebok,Footwear,East,8,27.92,06-Jun-2024
+1259,wei chen,wei.chen@example.com, reebok,Accessories,west,2,180.51,10/04/2024
+1282,Ahmed Garcia,ahmed.garcia@example.com,nike,accessories,south,8,$198.37,
+1122, Priya Khan ,priya.khan@example.com,REEBOK,Foot Wear,NORTH,4,55.47,01-03-2024
+1078, Maria Lopez ,maria.lopez@example.com,Nike,Apparel,S.,unknown,75.33,2024-09-26
+1567,Priya Lopez,priya.lopez@example.com,New Balance,accessories,W.,2,248.23,2024-09-27
+1320, Wei Garcia ,wei.garcia@example.com,Puma,Foot Wear,east,10,169.08,28-Feb-2024
+1589,ahmed garcia,ahmed.garcia@example.com,adidas ,Appar.,North,7,194.08,2024-02-28
+1151,Sara Khan,sara.khan@example.com,Puma,Accessories,South,9,35.85,01-05-2024
+1375,ahmed patel,ahmed.patel@example.com,NIKE,apparel,south,9,NA,2024-08-29
+1299, Priya Chen ,priya.chen@example.com, Nike ,Footwear,south,7,238.1,-
+1446,wei lopez,wei.lopez@example.com, reebok,apparel,NORTH,1,243.01,2024-11-09
+1517, Ahmed Khan ,ahmed.khan@example.com,NIKE,Accessories,north,4,69.9,2025-05-03
+1163,priya brown,priya.brown@example.com,Adidas,Access.,NORTH,7,94.2,03-30-2024
+1518, Priya Smith ,priya.smith@example.com,PUMA,ACCESSORIES,W.,7,65.51,15-Apr-2024
+1396,ahmed khan,ahmed.khan@example.com,nike,Foot Wear,South,5,43.35,09/03/2025
+1325,Sara Smith,sara.smith@example.com,REEBOK,apparel,S.,1,54.03,12/09/2024
+1403, Wei Smith ,wei.smith@example.com,nike,Accessories,east,7,127.31,29-Sep-2024
+1265,WEI CHEN,wei.chen@example.com, Nike ,footwear,east,3,240.94,08-06-2024
+1548, Ahmed Patel ,ahmed.patel@example.com,PUMA,Foot Wear,west,10,233.3,10-24-2024
+1499,Wei Garcia,,adidas ,apparel,east,6,29.2,17-Oct-2024
+1521,priya patel,priya.patel@example.com,REEBOK,accessories,South,9,223.17,12/06/2024
+1301,TOM KHAN,tom.khan@example.com,adidas ,accessories,E.,1,$22.75,08/05/2024
+1278,Sara Khan,sara.khan@example.com, reebok,footwear,west,1,$166.63,09-16-2024
+1143,MARIA SMITH,maria.smith@example.com,Nike,accessories,west,4,114.69,28-Oct-2024
+1458,MARIA SMITH,maria.smith@example.com,new balance ,Accessories,S.,2,61.39,30/11/2024
+1462, Diego Brown ,diego.brown@example.com,REEBOK,footwear,NORTH,2,113.56,12/02/2025
+1199,TOM BROWN,tom.brown@example.com,Adidas,APPAREL,west,10,82.93,11-04-2024
+1041,ahmed khan,ahmed.khan@example.com,nike,Apparel,S.,6,$121.67,n/a
+1449,priya patel,priya.patel@example.com,NIKE,ACCESSORIES,NORTH,4,158.16,04-24-2024
+1570,Tom Patel,tom.patel@example.com,REEBOK,accessories,W.,4,$23.57,NA
+1514,John Khan,john.khan@example.com,Puma,footwear,East,9,205.63,2024-11-17
+1364, Priya Garcia ,priya.garcia@example.com,Adidas,accessories,East,9,$127.66,23/01/2024
+1231,Ahmed Brown,ahmed.brown@example.com, Adidas,accessories,S.,4,66.64,10-Feb-2024
+1245,maria lopez,maria.lopez@example.com,PUMA,Appar.,east,1,$238.88,04-03-2025
+1433, Tom Patel ,tom.patel@example.com,Adidas,footwear,east,5,167.67,2024-06-11
+1313,John Smith,john.smith@example.com,REEBOK,footwear,North,6,96.89,31/03/2024
+1167,Tom Patel,tom.patel@example.com,Nike,apparel,West,2,41.41,30/11/2024
+1332,Ahmed Lopez,ahmed.lopez@example.com, Nike ,ACCESSORIES,west,8,,24/08/2024
+1158,AHMED KHAN,ahmed.khan@example.com,Adidas,Apparel,N.,1,Unknown,05-20-2024
+1486,Maria Smith,maria.smith@example.com,NIKE,Foot Wear,West,5,32.85,2024-05-31
+1263,MARIA GARCIA,maria.garcia@example.com,Puma,FOOTWEAR,West,7,227.89,2024-08-22
+1426,priya khan,priya.khan@example.com, Nike ,Appar.,south,4,36.83,N/A
+1029, Wei Smith ,wei.smith@example.com,NIKE,Apparel,NORTH,10,111.23,2024-11-03
+1238, Tom Brown ,tom.brown@example.com,Reebok,footwear,East,6,81.52,23-Sep-2024
+1250, Ahmed Smith ,ahmed.smith@example.com,new balance ,Footwear,south,5,124.44,05-02-2024
+1162,WEI BROWN,wei.brown@example.com, reebok,apparel,West,2,24.58,03-31-2024
+1149,Maria Lopez,maria.lopez@example.com,New Balance,Apparel,west,9,150.38,2024-09-17
+1226,JOHN BROWN,john.brown@example.com,Nike,apparel,East,10,246.42,2024-08-12
+1353,Priya Khan,priya.khan@example.com,New Balance,Accessories,West,1,158.37,05/03/2025
+1550, Wei Garcia ,wei.garcia@example.com,Puma,Footwear,west,NA,93.87,12-13-2024
+1094,tom lopez,tom.lopez@example.com,PUMA,Access.,South,10,$30.42,02/04/2025
+1440, Priya Khan ,priya.khan@example.com,Adidas,Footwear,west,10,229.29,29-Sep-2024
+1134,wei brown,wei.brown@example.com,ADIDAS,APPAREL,South,6,219.07,15-Sep-2024
+1221,maria garcia,maria.garcia@example.com,NIKE,Appar.,South,1,136.0,2024-11-03
+1085, Diego Patel ,diego.patel@example.com,adidas ,ACCESSORIES,South,3,226.7,10-08-2024
+1388,PRIYA BROWN,priya.brown@example.com,Reebok,Appar.,west,10,121.22,06-Mar-2024
+1187,John Lopez,john.lopez@example.com,ADIDAS,Accessories,South,6,106.29,2024-11-30
+1089, John Chen ,john.chen@example.com,adidas ,Accessories,North,1,80.87,03-Jun-2024
+1573,sara khan,sara.khan@example.com,NEW BALANCE,footwear,east,6,140.79,01/04/2024
+1034, John Lopez ,,puma,Access.,north,5,23.25,05-Mar-2024
+1217,wei lopez,wei.lopez@example.com,puma,apparel,W.,7,212.16,03-20-2025
+1072,Ahmed Garcia,ahmed.garcia@example.com,New Balance,ACCESSORIES,East,6,98.6,2025-02-07
+1305,-,maria.lopez@example.com,Puma,Access.,W.,1,132.86,03-03-2024
+1220, Ahmed Lopez ,ahmed.lopez@example.com, Nike ,footwear,W.,8,210.98,12-17-2024
+1473,priya garcia,priya.garcia@example.com,Reebok,apparel,S.,9,46.45,2025-02-18
+1551,MARIA KHAN,maria.khan@example.com, reebok,Footwear,North,4,21.2,05-May-2025
+1395,wei chen,wei.chen@example.com,PUMA,FOOTWEAR,south,6,$226.89,2024-05-17
+1394,PRIYA PATEL,priya.patel@example.com, Nike ,APPAREL,North,2,62.01,05-07-2025
+1110, Wei Brown ,wei.brown@example.com,New Balance,Apparel,S.,1,,01-30-2025
+1367,Maria Khan,maria.khan@example.com,Puma,FOOTWEAR,S.,1,$115.78,2024-12-14
+1412,ahmed lopez,ahmed.lopez@example.com,Nike,accessories,W.,2,124.93,2024-02-03
+1012,Ahmed Smith,ahmed.smith@example.com,Nike,Access.,North,10,$142.16,30-Apr-2024
+1343,Maria Brown,maria.brown@example.com,ADIDAS,Footwear,North,8,108.01,23-Sep-2024
+1198,priya brown,priya.brown@example.com,adidas ,Foot Wear,North,8,,03/02/2025
+1213,Tom Lopez,tom.lopez@example.com,Puma,Foot Wear,east,3,130.39,2024-11-06
+1596, Tom Brown ,tom.brown@example.com,puma,Foot Wear,west,5,unknown,19/04/2024
+1234,AHMED LOPEZ,ahmed.lopez@example.com,PUMA,Foot Wear,West,7,216.5,01-04-2025
+1588,Priya Brown,priya.brown@example.com, reebok,apparel,N.,5,$211.89,17-Apr-2024
+1420,diego lopez,diego.lopez@example.com,Puma,Appar.,W.,9,$150.54,14-Apr-2024
+1431,Ahmed Khan,ahmed.khan@example.com,NEW BALANCE,Footwear,south,5,247.81,19-Nov-2024
+1534, Tom Smith ,tom.smith@example.com, reebok,APPAREL,west,6,89.26,2025-01-07
+1216,Tom Smith,tom.smith@example.com,Puma,Foot Wear,South,n/a,139.11,2024-06-14
+1096,John Lopez,john.lopez@example.com,new balance ,Footwear,West,9,$213.47,08-13-2024
+1461,SARA PATEL,sara.patel@example.com, reebok,Foot Wear,West,5,52.95,15/10/2024
+1494, Tom Lopez ,tom.lopez@example.com, Nike ,footwear,North,10,22.5,09-13-2024
+1297,AHMED LOPEZ,ahmed.lopez@example.com,PUMA,footwear,NORTH,5,$217.31,08/07/2024
+1063, Priya Smith ,priya.smith@example.com,New Balance,Accessories,east,7,82.83,30-Oct-2024
+1222,tom brown,tom.brown@example.com,Nike,apparel,N.,9,180.46,2025-02-15
+1452,Wei Patel,wei.patel@example.com,NEW BALANCE,accessories,west,7,55.12,01/02/2025
+1095, Maria Chen ,maria.chen@example.com, Adidas,Access.,E.,9,88.95,2025-01-06
+1013,SARA CHEN,sara.chen@example.com,Adidas,Accessories,W.,10,79.98,02-Jun-2024
+1327,Sara Garcia,sara.garcia@example.com,Puma,apparel,west,2,64.88,10-Mar-2025
+1435,maria chen,maria.chen@example.com,Reebok,Footwear,South,3,211.18,04/01/2025
+1017,diego brown,diego.brown@example.com,Adidas,Appar.,South,3,$222.73,18/03/2025
+1268,priya chen,priya.chen@example.com,New Balance,Footwear,East,8,127.82,08/04/2024
+1527, Diego Brown ,diego.brown@example.com,Adidas,Foot Wear,north,1,108.56,01/12/2024
+1246, Priya Patel ,priya.patel@example.com,NIKE,Appar.,S.,1,41.61,2024-03-22
+1583, Ahmed Khan ,,New Balance,Accessories,south,9,143.21,10/10/2024
+1348, Ahmed Lopez ,ahmed.lopez@example.com, reebok,APPAREL,N.,2,134.25,11/08/2024
+1207,Priya Patel,priya.patel@example.com,NIKE,Accessories,north,4,43.9,2024-03-19
+1090, Diego Patel ,diego.patel@example.com,REEBOK,Apparel,north,8,$98.24,03-07-2024
+1307, John Smith ,john.smith@example.com,Adidas,accessories,west,2,134.93,2025-02-07
+1341,MARIA PATEL,maria.patel@example.com, reebok,apparel,N.,2,$175.60,14/05/2025
+1380,Maria Patel,maria.patel@example.com,NIKE,footwear,west,6,197.12,12-Aug-2024
+1417, Sara Khan ,sara.khan@example.com,Puma,Apparel,East,2,145.59,05/11/2024
+1344,tom khan,tom.khan@example.com,REEBOK,Access.,E.,-9,247.86,2024-01-19
+1471, Wei Chen ,wei.chen@example.com, Nike ,accessories,north,5,191.1,07-Sep-2024
+1512,MARIA PATEL,maria.patel@example.com,new balance ,Apparel,West,7,227.96,19-Nov-2024
+1351,Diego Brown,diego.brown@example.com,NEW BALANCE,Accessories,south,8,177.62,09-Mar-2025
+1451,Sara Garcia,sara.garcia@example.com,ADIDAS,Foot Wear,N.,6,212.56,2024-06-07
+1039,TOM KHAN,tom.khan@example.com,NEW BALANCE,Footwear,S.,,152.54,11-Aug-2024
+1086,Ahmed Lopez,ahmed.lopez@example.com,adidas ,accessories,north,3,103.01,22-Jul-2024
+1181, Diego Lopez ,diego.lopez@example.com,PUMA,Appar.,north,6,142.97,06/03/2025
+1032,Tom Chen,tom.chen@example.com,PUMA,Access.,north,2,147.69,23-Apr-2024
+1597, Sara Smith ,sara.smith@example.com,NIKE,APPAREL,South,10,104.84,2024-07-22
+1172,priya lopez,priya.lopez@example.com,Reebok,ACCESSORIES,S.,3,229.49,03-14-2025
+1543, Ahmed Khan ,ahmed.khan@example.com,Nike,Accessories,S.,3,51.37,2025-04-24
+1544,Priya Smith,priya.smith@example.com,Adidas,Footwear,S.,2,$43.83,04/09/2024
+1408,ahmed garcia,NA,NEW BALANCE,footwear,South,1,138.02,06-24-2024
+1532, Tom Chen ,tom.chen@example.com,NEW BALANCE,Access.,South,6,96.4,05-13-2025
+1579,tom chen,tom.chen@example.com,NEW BALANCE,accessories,east,9,89.02,05-Oct-2024
+1200, Ahmed Lopez ,ahmed.lopez@example.com,puma,accessories,South,10,$231.87,01-24-2025
+1292,diego brown,diego.brown@example.com,puma,Appar.,west,9,51.99,22/03/2025
+1555,TOM KHAN,tom.khan@example.com, reebok,Accessories,West,5,134.22,2024-01-29
+1510,maria khan,maria.khan@example.com,new balance ,Foot Wear,NORTH,7,$146.87,unknown
+1586,Wei Chen,wei.chen@example.com, Nike ,ACCESSORIES,west,7,149.03,07-Jan-2025
+1446,wei lopez,wei.lopez@example.com, reebok,apparel,NORTH,1,243.01,2024-11-09
+1510,maria khan,maria.khan@example.com,new balance ,Foot Wear,NORTH,7,$146.87,unknown
+1489,maria smith,maria.smith@example.com,puma,Footwear,S.,3,185.91,22/05/2024
+1563,Wei Chen,wei.chen@example.com,New Balance,FOOTWEAR,east,,127.28,02-10-2024
+1559,tom patel,tom.patel@example.com,Puma,footwear,south,9,$207.77,11-Jan-2024
+1133,PRIYA LOPEZ,priya.lopez@example.com,New Balance,Access.,north,6,62.1,04/08/2024
+1060,Priya Brown,priya.brown@example.com,Reebok,Access.,S.,1,$95.82,11-03-2024
+1026,sara chen,sara.chen@example.com,REEBOK,FOOTWEAR,east,7,203.97,21-Jun-2024
+1100,ahmed chen,ahmed.chen@example.com,New Balance,accessories,North,7,$176.67,04-12-2024
+1531, Wei Khan ,wei.khan@example.com,Puma,ACCESSORIES,west,2,179.09,2024-05-27
+1520, John Patel ,john.patel@example.com,PUMA,FOOTWEAR,South,4,$199.29,10-17-2024
+1363, John Smith ,john.smith@example.com, reebok,Access.,North,9,74.01,07-14-2024
+1309,Priya Khan,priya.khan@example.com,New Balance,Accessories,North,8,34.52,21/10/2024
+1252,Maria Chen,maria.chen@example.com, reebok,APPAREL,NORTH,4,233.95,15-Jan-2025
+1481, Maria Smith ,maria.smith@example.com,adidas ,footwear,East,5,245.41,05-12-2025
+1441,John Smith,john.smith@example.com,Nike,Access.,south,4,90.86,01-Aug-2024
+1476, Ahmed Khan ,ahmed.khan@example.com,New Balance,apparel,east,6,173.86,07-04-2024
+1022,maria chen,maria.chen@example.com,Adidas,APPAREL,north,5,25.62,21/10/2024
+1062, Sara Patel ,sara.patel@example.com,ADIDAS,ACCESSORIES,north,1,106.52,2024-10-17
+1148, Ahmed Patel ,ahmed.patel@example.com,Adidas,footwear,north,8,200.09,2024-03-01
+1483,wei patel,wei.patel@example.com,puma,accessories,West,6,205.78,06-Apr-2025
+1578,wei smith,,adidas ,apparel,West,8,221.45,12/10/2024
+1257,Priya Chen,priya.chen@example.com,Reebok,Apparel,East,10,232.03,2024-04-26
+1052,DIEGO SMITH,diego.smith@example.com,Puma,Apparel,E.,2,174.64,11-13-2024
+1242,diego garcia,diego.garcia@example.com,adidas ,Appar.,N.,8,203.53,11-Aug-2024
+1173, Maria Brown ,maria.brown@example.com,nike,Foot Wear,South,10,236.12,03-26-2025
+1035,JOHN GARCIA,john.garcia@example.com,REEBOK,APPAREL,South,5,209.09,04-30-2025
+1178,AHMED PATEL,ahmed.patel@example.com,ADIDAS,footwear,south,7,242.44,05/01/2024
+1120, Priya Smith ,priya.smith@example.com,NEW BALANCE,Apparel,NORTH,unknown,23.6,03-May-2024
+1275, Ahmed Chen ,ahmed.chen@example.com,new balance ,APPAREL,North,2,174.58,02-17-2024
+1044,PRIYA CHEN,priya.chen@example.com,REEBOK,apparel,S.,7,30.04,19/01/2024
+1300,sara patel,sara.patel@example.com,puma,Accessories,NORTH,7,82.7,11/12/2024
+1076,DIEGO BROWN,diego.brown@example.com,nike,Foot Wear,East,7,26.48,26-May-2024
+1368,TOM KHAN,tom.khan@example.com, Nike ,Footwear,N.,8,$156.67,01-25-2024
+1212,SARA PATEL,sara.patel@example.com,REEBOK,apparel,South,5,93.09,07-05-2024
+1267,WEI SMITH,wei.smith@example.com,Adidas,Appar.,west,8,166.47,01-25-2025
+1311,sara lopez,NA,Nike,footwear,NORTH,7,$129.48,25/04/2025
+1444, Priya Khan ,priya.khan@example.com,Nike,Footwear,W.,9,234.39,06-24-2024
+1503,Sara Chen,sara.chen@example.com,nike,apparel,west,2,131.85,30-Apr-2025
+1495,maria brown,maria.brown@example.com,adidas ,Foot Wear,S.,4,110.23,30-Nov-2024
+1033,Wei Khan,wei.khan@example.com,NEW BALANCE,APPAREL,W.,9,82.31,01/05/2025
+1009,Priya Garcia,priya.garcia@example.com,NIKE,Appar.,S.,3,152.53,08-08-2024
+1160, Tom Lopez ,tom.lopez@example.com,puma,Access.,west,-3,26.74,29/04/2024
+1285, Tom Lopez ,tom.lopez@example.com,nike,Accessories,N.,1,182.08,22/02/2025
+1295,Sara Lopez,sara.lopez@example.com,PUMA,Accessories,north,8,173.8,2024-09-30
+1277,TOM CHEN,,PUMA,Access.,E.,10,49.83,04-29-2024
+1580,ahmed brown,ahmed.brown@example.com,PUMA,APPAREL,S.,7,$93.35,18-Mar-2025
+1484,Maria Garcia,maria.garcia@example.com,ADIDAS,Foot Wear,S.,-5,60.88,20-Aug-2024
+1496,MARIA SMITH,maria.smith@example.com,puma,apparel,East,2,$214.72,01-22-2025
+1182, Diego Khan ,diego.khan@example.com,puma,accessories,E.,2,220.43,01-Mar-2024
+1548, Ahmed Patel ,ahmed.patel@example.com,PUMA,Foot Wear,west,10,233.3,10-24-2024
+1036,MARIA BROWN,maria.brown@example.com,NEW BALANCE,accessories,west,8,118.63,2024-05-15
+1156,ahmed smith,ahmed.smith@example.com,New Balance,FOOTWEAR,South,4,31.26,11/10/2024
+1002,SARA SMITH,sara.smith@example.com,New Balance,Apparel,E.,10,$64.23,07-13-2024
+1508,diego khan,diego.khan@example.com, Nike ,Apparel,east,9,134.8,01-26-2025
+1497,PRIYA LOPEZ,priya.lopez@example.com,NIKE,Apparel,N.,1,90.98,07-19-2024
+1308,,wei.patel@example.com,NEW BALANCE,accessories,South,1,24.38,04-08-2025
+1289,priya khan,priya.khan@example.com,NEW BALANCE,Foot Wear,E.,2,$239.85,2024-02-01
+1560,ahmed patel,ahmed.patel@example.com,NEW BALANCE,Apparel,NORTH,Unknown,$108.47,12-04-2024
+1414,tom lopez,tom.lopez@example.com,NEW BALANCE,Footwear,W.,10,192.8,12-30-2024
+1421,Ahmed Garcia,ahmed.garcia@example.com,Reebok,Appar.,East,3,27.37,07-16-2024
+1141,-,maria.patel@example.com, Nike ,Apparel,E.,3,186.98,09/02/2024
+1223, Diego Chen ,diego.chen@example.com,Adidas,Appar.,East,1,n/a,08-06-2024
+1183, Ahmed Garcia ,ahmed.garcia@example.com,new balance ,Foot Wear,S.,2,$88.62,18-Oct-2024
+1598,John Khan,john.khan@example.com,puma,Footwear,W.,8,221.24,31/12/2024
+1511,DIEGO KHAN,diego.khan@example.com,NEW BALANCE,APPAREL,east,-4,$27.52,08/08/2024
+1117,Unknown,tom.patel@example.com,nike,footwear,north,1,33.9,2024-01-07
+1001,Maria Chen,maria.chen@example.com,NEW BALANCE,Foot Wear,East,3,55.76,06-25-2024
+1113,MARIA GARCIA,maria.garcia@example.com,puma,Foot Wear,East,9,81.75,03-21-2025
+1334,AHMED SMITH,ahmed.smith@example.com,PUMA,Access.,NORTH,-3,105.79,23/04/2024
+1165,Diego Chen,diego.chen@example.com,Reebok,Apparel,south,6,40.41,2024-05-07
+1184,Tom Brown,tom.brown@example.com,Adidas,APPAREL,south,-1,195.07,10-Aug-2024
+1372,john smith,john.smith@example.com,Nike,Accessories,west,2,206.95,03-Apr-2024
+1274,WEI SMITH,wei.smith@example.com,nike,footwear,west,7,21.51,11-30-2024
+1000,JOHN SMITH,john.smith@example.com,Nike,Access.,South,3,$225.20,2024-11-04
+1566,MARIA LOPEZ,maria.lopez@example.com,PUMA,APPAREL,west,10,86.9,09-18-2024
+1540,PRIYA SMITH,priya.smith@example.com, Adidas,accessories,east,2,126.07,12-21-2024
+1500,ahmed patel,ahmed.patel@example.com,New Balance,Apparel,west,3,84.43,08-30-2024
+1383,PRIYA BROWN,priya.brown@example.com, reebok,Access.,N.,3,$138.99,2024-07-20
+1405,Maria Smith,maria.smith@example.com,Reebok,Apparel,E.,4,162.5,07-12-2024
+1561, Priya Patel ,priya.patel@example.com, Nike ,apparel,NORTH,10,N/A,25-Apr-2025
+1020,priya khan,priya.khan@example.com,NIKE,Appar.,NORTH,10,185.54,10/10/2024
+1176,Wei Brown,wei.brown@example.com,Puma,accessories,NORTH,9,140.59,2024-08-21
+1335,ahmed brown,ahmed.brown@example.com,new balance ,Accessories,west,2,24.0,11-01-2024
+1379,DIEGO PATEL,diego.patel@example.com,ADIDAS,ACCESSORIES,N.,8,$30.82,2025-03-16
+1545,wei chen,wei.chen@example.com,NEW BALANCE,ACCESSORIES,N.,3,208.27,2024-12-07
+1171,ahmed smith,ahmed.smith@example.com,NEW BALANCE,ACCESSORIES,south,5,184.29,26/03/2024
+1519, John Lopez ,john.lopez@example.com,new balance ,APPAREL,N.,7,226.52,05-30-2024
+1507,ahmed lopez,ahmed.lopez@example.com,REEBOK,Accessories,West,8,28.39,17/04/2024
+1152,Wei Garcia,wei.garcia@example.com,puma,accessories,west,10,198.45,13/01/2024
+1413,SARA BROWN,sara.brown@example.com,ADIDAS,ACCESSORIES,east,10,231.83,01-28-2024
+1165,Diego Chen,diego.chen@example.com,Reebok,Apparel,south,6,40.41,2024-05-07
+1581,Priya Khan,priya.khan@example.com, Nike ,apparel,West,9,93.05,07/01/2025
+1316,wei smith,wei.smith@example.com,REEBOK,FOOTWEAR,south,10,239.13,07/09/2024
+1258,Priya Chen,priya.chen@example.com, Nike ,Accessories,E.,10,$70.78,28-May-2024
+1474,Maria Brown,maria.brown@example.com,ADIDAS,accessories,South,3,n/a,09-25-2024
+1337,WEI LOPEZ,wei.lopez@example.com,new balance ,Foot Wear,NORTH,1,193.55,2024-06-28
+1538, Ahmed Smith ,ahmed.smith@example.com,REEBOK,Accessories,NORTH,3,217.57,10/01/2025
+1504, Priya Khan ,priya.khan@example.com,New Balance,ACCESSORIES,NORTH,7,$68.64,12/02/2024
+1398, Priya Garcia ,priya.garcia@example.com,adidas ,footwear,NORTH,2,52.12,04-29-2025
+1423,john garcia,john.garcia@example.com, reebok,ACCESSORIES,S.,10,135.57,23/07/2024
+1023,MARIA CHEN,maria.chen@example.com,Reebok,Footwear,N.,4,$139.13,12-07-2024
+1480,SARA KHAN,sara.khan@example.com,NEW BALANCE,footwear,north,10,222.21,2024-05-17
+1422,Priya Chen,priya.chen@example.com,New Balance,Apparel,E.,1,114.5,07/04/2025
+1119,Diego Lopez,diego.lopez@example.com,Nike,Foot Wear,west,9,$181.65,2025-04-15
+1256, Sara Brown ,sara.brown@example.com,Puma,Access.,South,1,80.95,23/07/2024
+1249,sara lopez,sara.lopez@example.com,new balance ,Appar.,South,7,226.69,04-05-2024

@@ -1,0 +1,28 @@
+'CustomerName': converted 7 placeholder values (e.g. 'N/A', 'unknown', '-') to proper missing (NaN).
+'Email': converted 5 placeholder values (e.g. 'N/A', 'unknown', '-') to proper missing (NaN).
+'Quantity': converted 8 placeholder values (e.g. 'N/A', 'unknown', '-') to proper missing (NaN).
+'UnitPrice': converted 7 placeholder values (e.g. 'N/A', 'unknown', '-') to proper missing (NaN).
+'OrderDate': converted 7 placeholder values (e.g. 'N/A', 'unknown', '-') to proper missing (NaN).
+'CustomerName': trimmed whitespace on 171 values.
+'Email': trimmed whitespace on 16 values.
+'Product': trimmed whitespace on 173 values.
+'Quantity': trimmed whitespace on 25 values.
+'UnitPrice': trimmed whitespace on 23 values.
+'OrderDate': trimmed whitespace on 19 values.
+'CustomerName': normalized capitalization on 312 free-text values (e.g. 'JOHN smith' -> 'John Smith').
+'Product': standardized 368 inconsistent labels into 5 canonical categories.
+'Category': resolved 111 abbreviated/aliased values (e.g. 'N.' -> 'North') using a lookup table.
+'Category': standardized 336 inconsistent labels into 3 canonical categories.
+'Region': resolved 176 abbreviated/aliased values (e.g. 'N.' -> 'North') using a lookup table.
+'Region': standardized 249 inconsistent labels into 4 canonical categories.
+'OrderDate': parsed mixed date formats into ISO datetime (0 values could not be parsed and are now missing).
+'Quantity': found 11 invalid values below the allowed minimum (0); treated as missing pending imputation.
+'Quantity': stripped currency symbols/commas and coerced to numeric.
+'UnitPrice': stripped currency symbols/commas and coerced to numeric.
+Removed 32 exact duplicate rows.
+'Quantity': filled 35 missing values using 'median' strategy (value used: 5.0).
+'UnitPrice': filled 23 missing values using 'median' strategy (value used: 125.24).
+'OrderDate': 17 missing values left as-is and flagged via new column 'OrderDate_missing' (not safe to guess/impute).
+'CustomerName': 13 missing values left as-is and flagged via new column 'CustomerName_missing' (not safe to guess/impute).
+'Email': 16 missing values left as-is and flagged via new column 'Email_missing' (not safe to guess/impute).
+Pipeline complete: 632 raw rows -> 600 clean rows.

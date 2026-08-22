@@ -1,0 +1,13 @@
+,dtype,missing_na,missing_tokens,unique_values,total_missing,pct_missing
+OrderID,int64,0,0,600,0,0.0
+CustomerName,str,13,0,56,13,2.17
+Email,str,16,0,56,16,2.67
+Product,str,0,0,5,0,0.0
+Category,str,0,0,3,0,0.0
+Region,str,0,0,4,0,0.0
+Quantity,float64,0,0,10,0,0.0
+UnitPrice,float64,0,0,573,0,0.0
+OrderDate,datetime64[us],17,0,343,17,2.83
+OrderDate_missing,bool,0,0,2,0,0.0
+CustomerName_missing,bool,0,0,2,0,0.0
+Email_missing,bool,0,0,2,0,0.0
